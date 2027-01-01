@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="The Crave Club">
+  <rect width="64" height="64" rx="14" fill="#D51519"/>
+  <defs>
+    <path id="c" d="M30 27H20V19Q20 16 18 16T16 19V41Q16 44 18 44T20 41V33H30V41Q30 53 18 53T6 41V19Q6 7 18 7T30 19Z"/>
+  </defs>
+  <g fill="#000" transform="translate(2 4)">
+    <use href="#c"/>
+    <use href="#c" x="27"/>
+  </g>
+  <g fill="#FFF9E7">
+    <use href="#c"/>
+    <use href="#c" x="27"/>
+  </g>
+</svg>
